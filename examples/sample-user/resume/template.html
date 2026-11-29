@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page{size:A4;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Liberation Sans",Arial,Helvetica,sans-serif;font-size:10pt;line-height:13pt;color:#1a1a1a;padding:28pt 40pt;width:595pt}
+.name{font-size:20pt;line-height:22pt;font-weight:bold;color:#1f4e79}
+.contact{margin-top:3pt;color:#444}
+.tag{margin-top:4pt;font-style:italic}
+h2{font-size:11pt;color:#1f4e79;text-transform:uppercase;letter-spacing:.6pt;border-bottom:1pt solid #1f4e79;margin:10pt 0 5pt;padding-bottom:2pt}
+.row{display:flex;justify-content:space-between}
+.it{font-style:italic;color:#444}
+ul{margin:2pt 0 4pt 14pt}
+li{margin-bottom:1.5pt}
+</style></head><body>
+<div class="name">Asha Verma</div>
+<div class="contact">Bengaluru, India · asha.verma@example.com · linkedin.com/in/example</div>
+<div data-slot="headline" class="tag">Product Manager, Payments | ex-backend engineer shipping reliable checkout and payouts at scale</div>
+
+<h2>Experience</h2>
+<div class="row"><b>Example Fintech Pvt Ltd</b><span>Bengaluru</span></div>
+<div class="row it"><span>Product Manager, Payments</span><span>2022 – Present</span></div>
+<ul data-slot="bullets:examplefin_pm">
+<li>Launched UPI Autopay for subscriptions, growing recurring payment volume 3x in 9 months</li>
+<li>Cut checkout drop-off 18% by redesigning the payment retry flow with engineering and design</li>
+<li>Defined payout reconciliation metrics adopted by finance and support, halving disputes</li>
+</ul>
+<div class="row"><b>Sample Software Labs</b><span>Pune</span></div>
+<div class="row it"><span>Backend Engineer</span><span>2019 – 2022</span></div>
+<ul data-slot="bullets:samplesw_eng">
+<li>Built the ledger service handling 2M transactions a day with 99.95% uptime</li>
+<li>Moved batch settlement jobs to event-driven processing, cutting settlement time from 6 hours to 40 minutes</li>
+</ul>
+
+<h2>Skills</h2>
+<p><b>Product:</b> <span data-slot="skills:product">roadmapping, PRDs, A/B testing, SQL, Mixpanel</span></p>
+<p><b>Technical:</b> <span data-slot="skills:technical">Java, Python, Kafka, PostgreSQL, AWS</span></p>
+
+<h2>Education</h2>
+<div class="row"><b>Example Institute of Technology</b><span>B.Tech, Computer Science, 2019</span></div>
+</body></html>

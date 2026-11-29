@@ -1,0 +1,9 @@
+# Job boards you approved at setup. find-jobs searches only these.
+# Re-run setup or edit this file to change the list.
+approved_on: ""
+boards: []
+# Example entry:
+#  - id: naukri
+#    name: Naukri
+#    how: search, signin
+#    query_hint: 'site:naukri.com "product manager" Bengaluru'

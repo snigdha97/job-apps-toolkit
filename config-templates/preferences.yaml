@@ -1,0 +1,39 @@
+# Job search preferences. The skills read this file; edit it any time.
+
+home:
+  city: ""
+  country: ""            # e.g. India, United States, United Kingdom
+  timezone: ""           # e.g. Asia/Kolkata, America/Los_Angeles
+
+regions: []              # regions from reference/job_boards.yaml, e.g. [india], [us], [india, remote]
+
+target:
+  titles: []             # e.g. ["Product Manager", "Senior Product Manager", "Technical Product Manager"]
+  focus: []              # e.g. ["data platform", "ML infrastructure", "AI products"]
+  exclude_titles: []     # e.g. ["Principal", "Director", "Associate"]
+  locations: []          # e.g. ["Bengaluru", "Hyderabad", "Remote (India)"]
+  remote: open           # only | open | no
+  company_size: any      # any | startup | growth | enterprise
+  exclude_companies: []
+
+compensation:
+  floor: 0               # minimum base you will consider
+  currency: ""           # INR, USD, GBP, EUR ...
+  period: year           # year | month | hour
+  notation: ""           # optional display style, e.g. "LPA" for India
+  skip_if_unlisted: false  # false = keep roles with no posted salary and flag them
+
+work_authorization:
+  needs_sponsorship_in: []   # countries; postings there that say "no sponsorship" are skipped
+  skip_citizenship_required: true
+
+search:
+  posted_within_days: 7
+  max_roles_per_run: 5       # ready-to-submit packets per run
+  confirm_open: true         # re-check each posting is still accepting applications
+
+documents:
+  page_size: Letter          # Letter (US/Canada) or A4 (most other countries)
+  max_pages: 1
+  cover_letters: false       # true = draft one only when a form requires it
+  output_dir: applications   # inside your job search folder, one subfolder per day
