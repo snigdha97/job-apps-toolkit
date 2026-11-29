@@ -1,0 +1,15 @@
+# Sample (fictional) user based in India
+home: { city: Bengaluru, country: India, timezone: Asia/Kolkata }
+regions: [india, remote]
+target:
+  titles: ["Product Manager", "Senior Product Manager"]
+  focus: ["payments", "fintech", "platform"]
+  exclude_titles: ["Director", "Associate", "Intern"]
+  locations: ["Bengaluru", "Remote (India)"]
+  remote: open
+  company_size: any
+  exclude_companies: []
+compensation: { floor: 3500000, currency: INR, period: year, notation: LPA, skip_if_unlisted: false }
+work_authorization: { needs_sponsorship_in: [], skip_citizenship_required: true }
+search: { posted_within_days: 7, max_roles_per_run: 5, confirm_open: true }
+documents: { page_size: A4, max_pages: 1, cover_letters: false, output_dir: applications }

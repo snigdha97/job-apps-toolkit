@@ -1,0 +1,9 @@
+approved_on: "2026-11-28"
+boards:
+  - { id: linkedin, name: LinkedIn Jobs, how: signin, query_hint: 'linkedin.com/jobs/search?keywords=product%20manager%20payments&location=Bengaluru&f_TPR=r604800' }
+  - { id: naukri, name: Naukri, how: "search, signin", query_hint: 'site:naukri.com "product manager" payments Bengaluru' }
+  - { id: iimjobs, name: iimjobs, how: "search, fetch", query_hint: 'site:iimjobs.com "product manager" fintech Bengaluru' }
+  - { id: cutshort, name: Cutshort, how: "search, fetch", query_hint: 'site:cutshort.io "product manager" payments' }
+  - { id: greenhouse, name: Greenhouse, how: "search, fetch, api", query_hint: 'site:job-boards.greenhouse.io "product manager" Bengaluru' }
+  - { id: lever, name: Lever, how: "search, fetch, api", query_hint: 'site:jobs.lever.co "product manager" Bangalore' }
+  - { id: wellfound, name: Wellfound, how: "search, fetch", query_hint: 'site:wellfound.com/jobs "product manager" India' }

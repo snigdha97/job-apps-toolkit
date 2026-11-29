@@ -1,0 +1,124 @@
+# Job board catalog by region. The setup skill proposes boards from this list based on
+# where the user lives and wants to work; the user approves the final list once, and it is
+# saved to their boards.yaml. Add a board here (with a PR) to make it available to everyone.
+#
+# access:
+#   search   - public pages; find with a web search such as  site:<domain> "<title>" <location>
+#   fetch    - public job pages can be read directly once found
+#   signin   - needs the user's own signed-in browser (the skill never clicks Apply/Save there)
+#   api      - has a public JSON endpoint per company
+# Each board also notes how to restrict to recent postings where it supports that.
+
+global:
+  - id: linkedin
+    name: LinkedIn Jobs
+    domain: linkedin.com/jobs
+    access: signin
+    recency: "URL param f_TPR=r604800 (last 7 days); f_WT=2 remote; geoId or location= for place"
+    notes: Job pages are often blocked to automated fetches; use the user's signed-in browser.
+  - id: greenhouse
+    name: Greenhouse (company boards)
+    domain: boards.greenhouse.io, job-boards.greenhouse.io
+    access: search, fetch, api
+    recency: "api: boards-api.greenhouse.io/v1/boards/<company>/jobs has updated_at"
+  - id: lever
+    name: Lever (company boards)
+    domain: jobs.lever.co
+    access: search, fetch, api
+    recency: "api: api.lever.co/v0/postings/<company>?mode=json has createdAt"
+  - id: ashby
+    name: Ashby (company boards)
+    domain: jobs.ashbyhq.com
+    access: search, fetch
+  - id: workable
+    name: Workable (company boards)
+    domain: apply.workable.com
+    access: search, fetch
+  - id: smartrecruiters
+    name: SmartRecruiters (company boards)
+    domain: jobs.smartrecruiters.com
+    access: search, fetch
+  - id: workday
+    name: Workday (company career sites)
+    domain: myworkdayjobs.com
+    access: search
+    notes: Pages render with JavaScript; a browser may be needed to read them.
+  - id: wellfound
+    name: Wellfound (startups)
+    domain: wellfound.com/jobs
+    access: search, fetch
+    notes: Job pages show salary, equity and a visa sponsorship field.
+  - id: indeed
+    name: Indeed (country site)
+    domain: "indeed.com, in.indeed.com, uk.indeed.com, ca.indeed.com, au.indeed.com, de.indeed.com ..."
+    access: search, signin
+    recency: "URL param fromage=7"
+  - id: glassdoor
+    name: Glassdoor
+    domain: glassdoor.com
+    access: signin
+
+remote:
+  - { id: weworkremotely, name: We Work Remotely, domain: weworkremotely.com, access: "search, fetch" }
+  - { id: remoteok, name: Remote OK, domain: remoteok.com, access: "search, fetch" }
+  - { id: remotive, name: Remotive, domain: remotive.com, access: "search, fetch, api" }
+  - { id: himalayas, name: Himalayas, domain: himalayas.app/jobs, access: "search, fetch" }
+
+us:
+  - { id: builtin, name: Built In, domain: builtin.com/jobs, access: "search, fetch", notes: "City sites for SF, NYC, Austin, Chicago, Seattle and more" }
+  - { id: ycombinator, name: Work at a Startup (Y Combinator), domain: workatastartup.com, access: signin }
+  - { id: dice, name: Dice, domain: dice.com, access: "search, fetch", notes: Tech roles }
+
+canada:
+  - { id: jobbank, name: Job Bank (Government of Canada), domain: jobbank.gc.ca, access: "search, fetch" }
+  - { id: builtin-toronto, name: Built In Toronto, domain: builtin.com/jobs (Toronto), access: "search, fetch" }
+
+india:
+  - { id: naukri, name: Naukri, domain: naukri.com, access: "search, signin", recency: "jobAge=7 in search URL" }
+  - { id: iimjobs, name: iimjobs, domain: iimjobs.com, access: "search, fetch", notes: Strong for product and management roles }
+  - { id: hirist, name: hirist.tech, domain: hirist.tech, access: "search, fetch", notes: Tech roles }
+  - { id: instahyre, name: Instahyre, domain: instahyre.com, access: signin }
+  - { id: cutshort, name: Cutshort, domain: cutshort.io, access: "search, fetch", notes: Startups }
+  - { id: foundit, name: foundit (formerly Monster India), domain: foundit.in, access: "search, fetch" }
+
+uk:
+  - { id: wttj, name: Welcome to the Jungle (formerly Otta), domain: welcometothejungle.com, access: "search, fetch" }
+  - { id: reed, name: Reed, domain: reed.co.uk, access: "search, fetch" }
+  - { id: totaljobs, name: Totaljobs, domain: totaljobs.com, access: "search, fetch" }
+  - { id: cwjobs, name: CWJobs, domain: cwjobs.co.uk, access: "search, fetch", notes: Tech roles }
+
+europe:
+  - { id: wttj-eu, name: Welcome to the Jungle, domain: welcometothejungle.com, access: "search, fetch", notes: "France, Spain, Czechia and more" }
+  - { id: stepstone, name: StepStone, domain: stepstone.de, access: "search, fetch", notes: Germany }
+  - { id: xing, name: XING, domain: xing.com/jobs, access: "search, signin", notes: "Germany, Austria, Switzerland" }
+  - { id: berlinstartupjobs, name: Berlin Startup Jobs, domain: berlinstartupjobs.com, access: "search, fetch" }
+  - { id: landingjobs, name: Landing.jobs, domain: landing.jobs, access: "search, fetch", notes: "Portugal and EU tech" }
+  - { id: euremotejobs, name: EU Remote Jobs, domain: euremotejobs.com, access: "search, fetch" }
+
+middle_east:
+  - { id: bayt, name: Bayt, domain: bayt.com, access: "search, fetch" }
+  - { id: naukrigulf, name: Naukrigulf, domain: naukrigulf.com, access: "search, fetch" }
+  - { id: gulftalent, name: GulfTalent, domain: gulftalent.com, access: "search, signin" }
+
+southeast_asia:
+  - { id: mycareersfuture, name: MyCareersFuture (Singapore), domain: mycareersfuture.gov.sg, access: "search, fetch" }
+  - { id: nodeflair, name: NodeFlair, domain: nodeflair.com, access: "search, fetch", notes: "Tech roles, Singapore and region" }
+  - { id: jobstreet, name: JobStreet, domain: jobstreet.com, access: "search, fetch", notes: "Malaysia, Singapore, Philippines, Indonesia" }
+
+australia_nz:
+  - { id: seek, name: SEEK, domain: "seek.com.au, seek.co.nz", access: "search, fetch", recency: "daterange=7" }
+  - { id: jora, name: Jora, domain: jora.com, access: "search, fetch" }
+
+japan:
+  - { id: tokyodev, name: TokyoDev, domain: tokyodev.com, access: "search, fetch", notes: English-friendly roles }
+  - { id: japandev, name: Japan Dev, domain: japan-dev.com, access: "search, fetch", notes: English-friendly roles }
+
+latin_america:
+  - { id: getonboard, name: Get on Board, domain: getonbrd.com, access: "search, fetch", notes: Tech roles }
+  - { id: computrabajo, name: Computrabajo, domain: computrabajo.com, access: "search, fetch" }
+  - { id: torre, name: Torre, domain: torre.ai, access: "search, fetch" }
+
+# Default proposal per region: always propose `global` boards (minus glassdoor) plus the
+# region's own list. Add `remote` when the user wants remote roles. When a user targets
+# several regions, merge the lists. When a region is not listed, propose `global` + `remote`
+# and ask the user which local boards they use.

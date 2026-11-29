@@ -1,0 +1,10 @@
+# Never commit personal config or outputs
+job-search/
+profile.md
+!config-templates/profile.md
+tracker.csv
+applications/
+interviews/
+*.pdf
+node_modules/
+dist/

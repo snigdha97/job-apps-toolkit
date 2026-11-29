@@ -1,0 +1,14 @@
+{
+  "name": "job-apps-toolkit",
+  "owner": {
+    "name": "job-apps-toolkit contributors"
+  },
+  "plugins": [
+    {
+      "name": "job-apps-toolkit",
+      "source": "./",
+      "description": "Region-aware job search, format-preserving resume tailoring, form pre-fill, tracker and interview prep."
+    }
+  ],
+  "description": "Region-aware job search and application toolkit for Claude Code."
+}

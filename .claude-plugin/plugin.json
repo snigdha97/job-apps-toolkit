@@ -1,0 +1,17 @@
+{
+  "name": "job-apps-toolkit",
+  "version": "0.1.0",
+  "description": "Find relevant jobs on the boards you approve for your region, tailor your own resume without changing its design, draft plain-language answers, pre-fill application forms, and track follow-ups and interview prep. Nothing is ever submitted without your approval.",
+  "author": {
+    "name": "job-apps-toolkit contributors"
+  },
+  "keywords": [
+    "jobs",
+    "resume",
+    "applications",
+    "career",
+    "interview-prep"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/snigdha97/job-apps-toolkit"
+}

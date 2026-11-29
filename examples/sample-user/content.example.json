@@ -1,0 +1,11 @@
+{
+  "headline": "Product Manager, Payments Platform | ex-backend engineer building reliable money movement for consumers and merchants",
+  "bullets": {
+    "examplefin_pm": [
+      "Cut checkout drop-off 18% by redesigning the payment retry flow with engineering and design",
+      "Launched UPI Autopay for subscriptions, growing recurring payment volume 3x in 9 months",
+      "Defined payout reconciliation metrics adopted by finance and support, halving disputes"
+    ]
+  },
+  "skills": { "product": "roadmapping, PRDs, experimentation, SQL, Mixpanel, payments compliance" }
+}
